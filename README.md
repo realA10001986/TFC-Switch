@@ -22,7 +22,7 @@ While for the cars shown later in the series and the one now in the Petersen Mus
 
 ### Dayton Switch
 
-These switches - going by Dayton Drum Switch 2X442 - are still made and available at [Grainger](https://www.grainger.com/product/DAYTON-Drum-Switch-Maintained-Reversing-2X442).
+These switches - going by Dayton Drum Switch 2X442 - are still made and available at [Grainger](https://www.grainger.com/product/DAYTON-Drum-Switch-Maintained-Reversing-2X442). Those differ only in minor details from the vintage ones used for the movies. Vintage ones sometimes appear on ebay.
 
 For the screws that hold it in place, I used [these](https://www.accu.co.uk/slotted-round-head-screws/368952-SFB-1-4-20-1-2-A2), 1/4-20 UNC, length 1".
 
@@ -40,7 +40,9 @@ The most difficult part is attaching the handle.
 
 The handle itself is a battery contact cleaner in real life, going under the name "Lynx" sometimes, and can be bought at [remybattery](https://remybattery.com/3-in-1-battery-cleaning-brush.html) in the US, or [at bikeshops](https://www.biketeile-service.de/en/electrics/battery/accessoriesforbatteries/3in1batterypostandterminalcleaner.html) in Germany. The one I got from the shop in Germany is [this one](https://www.lampa.it/en/articles/70021-3-in-1-battery-post-and-terminal-cleaner). They sometimes come with white covers which then obviously need painting.
 
-In order to attach the handle to the switch, I bought a 1/4 inch drive extension set, cut one of those extensions in two parts and welded the male part, approx. 1.5cm in length, to the switch, right on top of the existing square end of the axle. Since the connection between male and female parts of this extension set was too loose for my taste, I welded a nut on top of the female end, and drilled out the thread so the nut holds the axle with the male end better in place. Then I adjusted the female part in length so that it fits exactly into the handle and its rear end touches the end of the handle's inside. That part also got some excess weld points and a few superficial cuts using a cutting disc, in order to make the surface as rough as possible. The final step was to pour some epoxy resin into the handle, immediately put the female part in and ... wait. I repeated that process until the epoxy level was close the the top of the metal part. Beware: There is a hole in the handle on the side of the golden brush where resin might flow out in the process; cover this with tape before starting.
+If you were lucky to find a vintage Dayton, attaching the handle is way easier than with the new versions. Please contact [CircuitSetup](https://circuitsetup.us), they can provide you with instructions and parts.
+
+In order to attach the handle to the current version of the switch, I bought a 1/4 inch drive extension set, cut one of those extensions in two parts and welded the male part, approx. 1.5cm in length, to the switch, right on top of the existing square end of the axle. Since the connection between male and female parts of this extension set was too loose for my taste, I welded a nut on top of the female end, and drilled out the thread so the nut holds the axle with the male end better in place. Then I adjusted the female part in length so that it fits exactly into the handle and its rear end touches the end of the handle's inside. That part also got some excess weld points and a few superficial cuts using a cutting disc, in order to make the surface as rough as possible. The final step was to pour some epoxy resin into the handle, immediately put the female part in and ... wait. I repeated that process until the epoxy level was close the the top of the metal part. Beware: There is a hole in the handle on the side of the golden brush where resin might flow out in the process; cover this with tape before starting.
 
 <img src="img/dayt1.jpg">
 <img src="img/dayt2.jpg">
