@@ -3,6 +3,8 @@
 
 Pictures above show version 3 of the TFC board. Version 4 adds two potential-free contacts for switching external gear through the Dayton switch.
 
+You can buy a version 4 board from [CircuitSetup](https://circuitsetup.us/product/delorean-time-machine-tfc-drive-switch-terminal-pcb/) (the pic on the page does not show the current version).
+
 To have [JCLPCB](https://jlcpcb.com) make your TFC Switch PCB:
 1) Create an account at jlcpcb.com
 2) Click "Upload Gerber file" or "order now"
